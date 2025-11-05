@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+python-multipart
+spacy
+pandas
+python-docx
+pypdf2
+streamlit
